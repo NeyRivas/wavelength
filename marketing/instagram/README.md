@@ -13,3 +13,14 @@ Sistema visual: un fondo plano por formato, texto en tinta y lavanda como único
 Carruseles en papel (`#f7f6f2`), Reels en tinta (`#181820`), posts sueltos en lavanda (`#c9c3f4`).
 
 Para cambiar un texto: edita `calendar.mjs`, corre `node render.mjs <n>` y luego `node build-page.mjs`.
+
+## Reels con video real
+
+`stock-reel.mjs` arma Reels con clips de video reales cortados al ritmo de la música,
+un zoom de impacto en cada corte y el texto animado encima.
+
+- Clips y música: [Mixkit](https://mixkit.co) (licencia gratuita, uso comercial, sin atribución).
+- Captura de la app: sameeeish.com en tamaño celular (Playwright).
+- Los archivos de video y música no se guardan en git por tamaño; el script dice qué IDs usa.
+- Uso: `node stock-reel.mjs <carpeta-media> <salida.mp4>` (la carpeta lleva `hd/`, `music/` y `app/home.png`).
+- Resultado de la primera prueba: `out/extras/couples-rapid-fire-real.mp4`.
