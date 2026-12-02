@@ -81,7 +81,8 @@ function card(p) {
 
 const weeks = [];
 // Real publishing order: by date, then number (posts can move days).
-const BY_DATE = [...POSTS].sort((a, b) => a.date.localeCompare(b.date) || a.n - b.n);
+const UPCOMING = POSTS.filter((p) => !p.status);
+const BY_DATE = [...UPCOMING].sort((a, b) => a.date.localeCompare(b.date) || a.n - b.n);
 for (const p of BY_DATE) {
   const d = new Date(`${p.date}T12:00:00`);
   const monday = new Date(d);
@@ -92,7 +93,18 @@ for (const p of BY_DATE) {
   w.posts.push(p);
 }
 
-const count = (fn) => POSTS.filter(fn).length;
+const count = (fn) => UPCOMING.filter(fn).length;
+const fmt = (iso) => {
+  const d = new Date(`${iso}T12:00:00`);
+  return `${d.getDate()} de ${["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"][d.getMonth()]}`;
+};
+const listOf = (status) =>
+  POSTS.filter((p) => p.status === status)
+    .map(
+      (p) =>
+        `<li><span class="n">#${p.n}</span> ${esc(p.cover?.title?.replace(/\*/g, "") ?? p.title ?? p.question ?? p.statement?.text.replace(/\*|\n/g, " "))} <small>${FORMAT[p.format].label}</small></li>`,
+    )
+    .join("");
 const html = `<title>Calendario Sameeeish</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -171,11 +183,15 @@ details summary { cursor: pointer; font-weight: 800; font-size: .75rem; letter-s
   .body { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "frames" "copy"; }
   .strip img { width: 200px; }
 }
+.done-list ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px; }
+.done-list li { color: var(--muted); }
+.done-list .n { font-family: var(--display); font-style: italic; color: var(--accent); margin-right: 6px; }
+.done-list small { margin-left: 6px; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 @media (prefers-reduced-motion: reduce) { .strip { scroll-behavior: auto; } }
 </style>
 <div class="wrap">
-  <h1>Calendario de Instagram, <em>los primeros 30</em></h1>
-  <p class="lede">Del 20 de octubre al 23 de noviembre de 2026, 6 publicaciones por semana. Los posts, carruseles y Reels animados están listos para subir; los Reels grabados traen su guion y portada. Los textos de los posts van en inglés porque el producto está en inglés.</p>
+  <h1>Calendario de Instagram, <em>lo que sigue</em></h1>
+  <p class="lede">Del ${fmt(BY_DATE[0].date)} al ${fmt(BY_DATE.at(-1).date)}, 6 publicaciones por semana. Todo está listo para subir. Lo ya publicado y lo que quedó fuera de temporada está al final. Los textos de los posts van en inglés porque el producto está en inglés.</p>
   <div class="system" aria-label="Sistema visual">
     <div class="sys"><span class="sw" style="background:#f7f6f2"></span><div><b>Papel</b><span>Carruseles · ${count((p) => p.format === "carousel")}</span></div></div>
     <div class="sys"><span class="sw" style="background:#181820"></span><div><b>Tinta</b><span>Reels · ${count((p) => p.format === "reel")}</span></div></div>
@@ -186,8 +202,7 @@ details summary { cursor: pointer; font-weight: 800; font-size: .75rem; letter-s
     <button type="button" class="filter" id="f-reel" data-f="reel" aria-pressed="false">Reels</button>
     <button type="button" class="filter" id="f-carousel" data-f="carousel" aria-pressed="false">Carruseles</button>
     <button type="button" class="filter" id="f-post" data-f="post" aria-pressed="false">Posts</button>
-    <button type="button" class="filter" id="f-film" data-f="film" aria-pressed="false">Por grabar</button>
-    <span class="totals">${POSTS.length} publicaciones · ${count((p) => p.kind === "filmed")} por grabar</span>
+${count((p) => p.kind === "filmed") ? '    <button type="button" class="filter" id="f-film" data-f="film" aria-pressed="false">Por grabar</button>\n' : ""}    <span class="totals">${UPCOMING.length} por publicar</span>
   </div>
   ${weeks
     .map((w, i) => {
@@ -196,6 +211,8 @@ details summary { cursor: pointer; font-weight: 800; font-size: .75rem; letter-s
       return `<section class="week"><h2>Semana ${i + 1} <small>${w.monday.getDate()} ${MONTHS[w.monday.getMonth()]} – ${end.getDate()} ${MONTHS[end.getMonth()]}</small></h2>${w.posts.map(card).join("")}</section>`;
     })
     .join("")}
+  <section class="week done-list"><h2>Ya publicado</h2><ul>${listOf("published")}</ul></section>
+  <section class="week done-list"><h2>Archivo <small>pasó la fecha sin publicarse, guardado para el próximo año</small></h2><ul>${listOf("archived")}</ul></section>
 </div>
 <script>
 const KIND = ${JSON.stringify(Object.fromEntries(POSTS.map((p) => [p.n, p.kind ?? ""])))};

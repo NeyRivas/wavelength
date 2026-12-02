@@ -76,260 +76,29 @@ details summary { cursor: pointer; font-weight: 800; font-size: .75rem; letter-s
   .body { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "frames" "copy"; }
   .strip img { width: 200px; }
 }
+.done-list ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px; }
+.done-list li { color: var(--muted); }
+.done-list .n { font-family: var(--display); font-style: italic; color: var(--accent); margin-right: 6px; }
+.done-list small { margin-left: 6px; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 @media (prefers-reduced-motion: reduce) { .strip { scroll-behavior: auto; } }
 </style>
 <div class="wrap">
-  <h1>Calendario de Instagram, <em>los primeros 30</em></h1>
-  <p class="lede">Del 20 de octubre al 23 de noviembre de 2026, 6 publicaciones por semana. Los posts, carruseles y Reels animados están listos para subir; los Reels grabados traen su guion y portada. Los textos de los posts van en inglés porque el producto está en inglés.</p>
+  <h1>Calendario de Instagram, <em>lo que sigue</em></h1>
+  <p class="lede">Del 2 de diciembre al 19 de diciembre, 6 publicaciones por semana. Todo está listo para subir. Lo ya publicado y lo que quedó fuera de temporada está al final. Los textos de los posts van en inglés porque el producto está en inglés.</p>
   <div class="system" aria-label="Sistema visual">
-    <div class="sys"><span class="sw" style="background:#f7f6f2"></span><div><b>Papel</b><span>Carruseles · 11</span></div></div>
-    <div class="sys"><span class="sw" style="background:#181820"></span><div><b>Tinta</b><span>Reels · 16</span></div></div>
-    <div class="sys"><span class="sw" style="background:#c9c3f4"></span><div><b>Lavanda</b><span>Posts · 4</span></div></div>
+    <div class="sys"><span class="sw" style="background:#f7f6f2"></span><div><b>Papel</b><span>Carruseles · 5</span></div></div>
+    <div class="sys"><span class="sw" style="background:#181820"></span><div><b>Tinta</b><span>Reels · 8</span></div></div>
+    <div class="sys"><span class="sw" style="background:#c9c3f4"></span><div><b>Lavanda</b><span>Posts · 3</span></div></div>
   </div>
   <div class="toolbar" role="toolbar" aria-label="Filtrar por formato">
     <button type="button" class="filter" id="f-all" data-f="all" aria-pressed="true">Todos</button>
     <button type="button" class="filter" id="f-reel" data-f="reel" aria-pressed="false">Reels</button>
     <button type="button" class="filter" id="f-carousel" data-f="carousel" aria-pressed="false">Carruseles</button>
     <button type="button" class="filter" id="f-post" data-f="post" aria-pressed="false">Posts</button>
-    <button type="button" class="filter" id="f-film" data-f="film" aria-pressed="false">Por grabar</button>
-    <span class="totals">31 publicaciones · 0 por grabar</span>
+    <span class="totals">16 por publicar</span>
   </div>
-  <section class="week"><h2>Semana 1 <small>19 oct – 25 oct</small></h2><article class="post" data-format="reel" id="p1">
-  <div class="when"><span class="n">1</span><span class="day">mar</span><span class="date">20 oct</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>What is Sameeeish?</h3>
-      <div class="chips"><span class="chip chip--reel">Reel</span><span class="chip">Producto</span><span class="chip chip--ready">Listo para subir</span><span class="chip chip--pin">Fijar</span></div>
-    </header>
-    <div class="frames"><video src="out/01-reel.mp4" poster="out/01-reel-cover.png" controls muted loop playsinline preload="none" width="1080" height="1920"></video></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c1">Copiar caption</button></div>
-      <pre class="caption" id="c1">Two people. Same questions. Answered separately — then you see where you're the same… and where you're -ish. 💜
-
-It's not a compatibility score. It's the conversation you haven't had yet.
-
-Play it free (no sign up) → link in bio
-
-#questionsforcouples #bestfriendquiz #conversationstarters #twoplayergame</pre>
-      
-      <dl class="meta"><div><dt>Audio</dt><dd>Audio tendencia suave/lo-fi; texto ya está en pantalla</dd></div><div><dt>Nota</dt><dd>Post fijado #1. Es la presentación de la marca: debe ser lo primero que vea quien llega al perfil.</dd></div></dl>
-    </div>
-  </div>
-</article><article class="post" data-format="carousel" id="p2">
-  <div class="when"><span class="n">2</span><span class="day">mié</span><span class="date">21 oct</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>10 first-date questions that aren't boring</h3>
-      <div class="chips"><span class="chip chip--carousel">Carrusel</span><span class="chip">Preguntas</span><span class="chip chip--ready">Listo para subir</span><span class="chip chip--pin">Fijar</span></div>
-    </header>
-    <div class="frames strip" tabindex="0" aria-label="Slides del carrusel"><img src="out/02-carousel/01.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/02-carousel/02.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/02-carousel/03.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/02-carousel/04.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/02-carousel/05.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/02-carousel/06.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/02-carousel/07.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/02-carousel/08.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/02-carousel/09.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/02-carousel/10.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/02-carousel/11.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/02-carousel/12.png" alt="" loading="lazy" width="1080" height="1350"></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c2">Copiar caption</button></div>
-      <pre class="caption" id="c2">&quot;So… what do you do?&quot; — we can do better. 😅
-
-10 first-date questions that actually start a conversation. Save this for your next date (or send it to the friend who has one tonight).
-
-Want to know how they'd answer before you ask? Play them in Sameeeish — you each answer separately, then compare.
-Play it free (no sign up) → link in bio
-
-#firstdatequestions #datingtips #conversationstarters #gettingtoknowyou</pre>
-      
-      <dl class="meta"><div><dt>Nota</dt><dd>Post fijado #2. Carrusel de guardados: la métrica a mirar son los saves.</dd></div></dl>
-    </div>
-  </div>
-</article><article class="post" data-format="reel" id="p4">
-  <div class="when"><span class="n">4</span><span class="day">sáb</span><span class="date">24 oct</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>If we won $10 million</h3>
-      <div class="chips"><span class="chip chip--reel">Reel</span><span class="chip">Preguntas</span><span class="chip chip--ready">Listo para subir</span></div>
-    </header>
-    <div class="frames"><video src="out/04-reel.mp4" poster="out/04-reel-cover.png" controls muted loop playsinline preload="none" width="1080" height="1920"></video></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c4">Copiar caption</button></div>
-      <pre class="caption" id="c4">One of us is being responsible. One of us bought a boat. ⛵
-
-If you won $10 million tomorrow, what's the first thing your person would do? Answer separately, then compare 👇
-
-Play it free (no sign up) → link in bio
-
-#couplesquestions #questionsforcouples #relationshipquestions #datenightideas</pre>
-      
-      <dl class="meta"><div><dt>Audio</dt><dd>Audio upbeat/lujoso en tendencia (tipo “money”)</dd></div><div><dt>Nota</dt><dd>Era el post del 23 oct; pasó a Reel (chat con contador y texto letra por letra) y se publicó el 24.</dd></div></dl>
-    </div>
-  </div>
-</article><article class="post" data-format="carousel" id="p5">
-  <div class="when"><span class="n">5</span><span class="day">sáb</span><span class="date">24 oct</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>A date night in, sorted.</h3>
-      <div class="chips"><span class="chip chip--carousel">Carrusel</span><span class="chip">Date night</span><span class="chip chip--ready">Listo para subir</span></div>
-    </header>
-    <div class="frames strip" tabindex="0" aria-label="Slides del carrusel"><img src="out/05-carousel/01.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/05-carousel/02.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/05-carousel/03.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/05-carousel/04.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/05-carousel/05.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/05-carousel/06.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/05-carousel/07.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/05-carousel/08.png" alt="" loading="lazy" width="1080" height="1350"></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c5">Copiar caption</button></div>
-      <pre class="caption" id="c5">Date night in, no planning required. 🕯️
-
-1. Phones down, snacks out
-2. Pick a vibe
-3. Say your answer BEFORE you hear theirs
-
-5 questions inside, one for every mood. Want 60 more? Our Date Night deck is free — play it free (no sign up) → link in bio
-
-#couplesquestions #questionsforcouples #relationshipquestions #datenightideas</pre>
-      
-      <dl class="meta"><div><dt>Nota</dt><dd>El link de bio puede apuntar a /play/dating-couples/date-night esta semana.</dd></div></dl>
-    </div>
-  </div>
-</article><article class="post" data-format="reel" id="p3">
-  <div class="when"><span class="n">3</span><span class="day">dom</span><span class="date">25 oct</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>Which reality show would we fail at?</h3>
-      <div class="chips"><span class="chip chip--reel">Reel</span><span class="chip">We played it</span><span class="chip chip--ready">Listo para subir</span></div>
-    </header>
-    <div class="frames"><video src="out/03-reel.mp4" poster="out/03-reel-cover.png" controls muted loop playsinline preload="none" width="1080" height="1920"></video></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c3">Copiar caption</button></div>
-      <pre class="caption" id="c3">We answered separately. We did NOT agree. 😂
-
-&quot;If we had to compete on a reality show together, which one would we absolutely fail at?&quot;
-
-Tell us what you two would say 👇 — then play the full game together. Play it free (no sign up) → link in bio
-
-#couplesquestions #questionsforcouples #relationshipquestions #datenightideas</pre>
-      
-      <dl class="meta"><div><dt>Audio</dt><dd>Audio cómico en tendencia</dd></div><div><dt>Nota</dt><dd>Era para grabar; pasó a Reel animado. Movido al domingo 25 oct para ponerse al día.</dd></div></dl>
-    </div>
-  </div>
-</article></section><section class="week"><h2>Semana 2 <small>26 oct – 1 nov</small></h2><article class="post" data-format="reel" id="p6">
-  <div class="when"><span class="n">6</span><span class="day">lun</span><span class="date">26 oct</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>Best friends: how well do you know me?</h3>
-      <div class="chips"><span class="chip chip--reel">Reel</span><span class="chip">We played it</span><span class="chip chip--ready">Listo para subir</span></div>
-    </header>
-    <div class="frames"><video src="out/06-reel.mp4" poster="out/06-reel-cover.png" controls muted loop playsinline preload="none" width="1080" height="1920"></video></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c6">Copiar caption</button></div>
-      <pre class="caption" id="c6">10 years of friendship vs. one question: &quot;Which fictional character would I defend with my life?&quot; 💙
-
-Send this to your best friend and make them prove it. Play it free (no sign up) → link in bio
-
-#bestfriendquiz #howwelldoyouknowme #bestfriends #friendshipgoals</pre>
-      
-      <dl class="meta"><div><dt>Audio</dt><dd>Audio de amistad en tendencia</dd></div><div><dt>Nota</dt><dd>Era para grabar; pasó a Reel animado (variante adivinar la respuesta).</dd></div></dl>
-    </div>
-  </div>
-</article><article class="post" data-format="carousel" id="p7">
-  <div class="when"><span class="n">7</span><span class="day">mar</span><span class="date">27 oct</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>Ask these before moving in together</h3>
-      <div class="chips"><span class="chip chip--carousel">Carrusel</span><span class="chip">Preguntas</span><span class="chip chip--ready">Listo para subir</span></div>
-    </header>
-    <div class="frames strip" tabindex="0" aria-label="Slides del carrusel"><img src="out/07-carousel/01.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/07-carousel/02.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/07-carousel/03.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/07-carousel/04.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/07-carousel/05.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/07-carousel/06.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/07-carousel/07.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/07-carousel/08.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/07-carousel/09.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/07-carousel/10.png" alt="" loading="lazy" width="1080" height="1350"></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c7">Copiar caption</button></div>
-      <pre class="caption" id="c7">Moving in together? Ask these first. 🏡
-
-Not to &quot;pass a test&quot; — just so you're not finding out about the alone-time thing on day three.
-
-Tip: answer them separately in Sameeeish so neither of you just agrees with the other. Play it free (no sign up) → link in bio
-
-#deepquestions #relationshipquestions #couplesquestions #conversationstarters</pre>
-      
-      <dl class="meta"><div><dt>Nota</dt><dd>Contenido de alto guardado. Responder comentarios con empatía (tema serio).</dd></div></dl>
-    </div>
-  </div>
-</article><article class="post" data-format="post" id="p8">
-  <div class="when"><span class="n">8</span><span class="day">mié</span><span class="date">28 oct</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>No score. No sign up. Just  two perspectives. </h3>
-      <div class="chips"><span class="chip chip--post">Post</span><span class="chip">Producto</span><span class="chip chip--ready">Listo para subir</span></div>
-    </header>
-    <div class="frames"><img src="out/08-post.png" alt="" loading="lazy" width="1080" height="1350"></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c8">Copiar caption</button></div>
-      <pre class="caption" id="c8">We're not here to tell you if you're &quot;compatible.&quot; 💜
-
-Sameeeish shows you where you think the same — and where you're -ish. The -ish is the good part: that's the conversation.
-
-Play it free (no sign up) → link in bio
-
-#questionsforcouples #bestfriendquiz #conversationstarters #twoplayergame</pre>
-      
-      <dl class="meta"><div><dt>Nota</dt><dd>Post manifiesto. Cierra la primera fila del grid con la propuesta de valor.</dd></div></dl>
-    </div>
-  </div>
-</article><article class="post" data-format="reel" id="p9">
-  <div class="when"><span class="n">9</span><span class="day">jue</span><span class="date">29 oct</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>How to play Sameeeish in 15 seconds</h3>
-      <div class="chips"><span class="chip chip--reel">Reel</span><span class="chip">Producto</span><span class="chip chip--ready">Listo para subir</span><span class="chip chip--pin">Fijar</span></div>
-    </header>
-    <div class="frames"><video src="out/09-reel.mp4" poster="out/09-reel-cover.png" controls muted loop playsinline preload="none" width="1080" height="1920"></video></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c9">Copiar caption</button></div>
-      <pre class="caption" id="c9">How it works:
-1. Pick a game (or write your own questions)
-2. Answer them on your own
-3. Send the link to your person
-4. See where you're the same… and where you're -ish 💜
-
-No app to download. No account. Play it free (no sign up) → link in bio
-
-#questionsforcouples #bestfriendquiz #conversationstarters #twoplayergame</pre>
-      
-      <dl class="meta"><div><dt>Audio</dt><dd>Audio tendencia upbeat</dd></div><div><dt>Nota</dt><dd>Post fijado #3. Era grabación de pantalla; pasó a tutorial animado con un celular ilustrado (no es captura real de la app).</dd></div></dl>
-    </div>
-  </div>
-</article><article class="post" data-format="carousel" id="p10">
-  <div class="when"><span class="n">10</span><span class="day">vie</span><span class="date">30 oct</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>Spooky-ish questions for two</h3>
-      <div class="chips"><span class="chip chip--carousel">Carrusel</span><span class="chip">Fechas</span><span class="chip chip--ready">Listo para subir</span></div>
-    </header>
-    <div class="frames strip" tabindex="0" aria-label="Slides del carrusel"><img src="out/10-carousel/01.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/10-carousel/02.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/10-carousel/03.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/10-carousel/04.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/10-carousel/05.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/10-carousel/06.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/10-carousel/07.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/10-carousel/08.png" alt="" loading="lazy" width="1080" height="1350"></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c10">Copiar caption</button></div>
-      <pre class="caption" id="c10">Halloween plans: blanket, candy, and arguing about who dies first. 🎃👻
-
-Save for tomorrow night. Answer at the same time — the one who hesitates is lying.
-
-Play it free (no sign up) → link in bio
-
-#halloweendate #couplesquestions #halloweennight #datenightideas</pre>
-      
-      <dl class="meta"><div><dt>Nota</dt><dd>Preguntas propias de temporada (no están en la app). Publicar viernes para que lo guarden para el sábado.</dd></div></dl>
-    </div>
-  </div>
-</article><article class="post" data-format="reel" id="p11">
-  <div class="when"><span class="n">11</span><span class="day">sáb</span><span class="date">31 oct</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>Who dies first in a horror movie?</h3>
-      <div class="chips"><span class="chip chip--reel">Reel</span><span class="chip">Fechas</span><span class="chip chip--ready">Listo para subir</span></div>
-    </header>
-    <div class="frames"><video src="out/11-reel.mp4" poster="out/11-reel-cover.png" controls muted loop playsinline preload="none" width="1080" height="1920"></video></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c11">Copiar caption</button></div>
-      <pre class="caption" id="c11">We agreed instantly. Concerning. 🎃
-
-Answer separately, then compare: who dies first in your horror movie? 👇
-
-Play it free (no sign up) → link in bio
-
-#halloween #couplesquestions #halloweennight #couplegoals</pre>
-      
-      <dl class="meta"><div><dt>Audio</dt><dd>Audio de suspenso/terror en tendencia</dd></div><div><dt>Nota</dt><dd>Formato revelación en chat. Este termina en SAME para variar. Solo añade audio de Halloween.</dd></div></dl>
-    </div>
-  </div>
-</article></section><section class="week"><h2>Semana 3 <small>2 nov – 8 nov</small></h2><article class="post" data-format="reel" id="p12">
-  <div class="when"><span class="n">12</span><span class="day">lun</span><span class="date">2 nov</span></div>
+  <section class="week"><h2>Semana 1 <small>30 nov – 6 dic</small></h2><article class="post" data-format="reel" id="p12">
+  <div class="when"><span class="n">12</span><span class="day">mié</span><span class="date">2 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>If I got arrested…</h3>
@@ -350,7 +119,7 @@ Play it free (no sign up) → link in bio
     </div>
   </div>
 </article><article class="post" data-format="carousel" id="p13">
-  <div class="when"><span class="n">13</span><span class="day">mar</span><span class="date">3 nov</span></div>
+  <div class="when"><span class="n">13</span><span class="day">jue</span><span class="date">3 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>7 flirty questions to ask tonight</h3>
@@ -371,7 +140,7 @@ Play it free (no sign up) → link in bio
     </div>
   </div>
 </article><article class="post" data-format="post" id="p14">
-  <div class="when"><span class="n">14</span><span class="day">mié</span><span class="date">4 nov</span></div>
+  <div class="when"><span class="n">14</span><span class="day">vie</span><span class="date">4 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>What's the first thing you actually noticed about me?</h3>
@@ -392,7 +161,7 @@ Play it free (no sign up) → link in bio
     </div>
   </div>
 </article><article class="post" data-format="reel" id="p15">
-  <div class="when"><span class="n">15</span><span class="day">jue</span><span class="date">5 nov</span></div>
+  <div class="when"><span class="n">15</span><span class="day">sáb</span><span class="date">5 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>6 years together, still surprised</h3>
@@ -412,8 +181,8 @@ Play it free (no sign up) → link in bio
       <dl class="meta"><div><dt>Audio</dt><dd>Audio suave/emocional</dd></div><div><dt>Nota</dt><dd>Era para grabar; pasó a Reel animado con contador.</dd></div></dl>
     </div>
   </div>
-</article><article class="post" data-format="carousel" id="p16">
-  <div class="when"><span class="n">16</span><span class="day">vie</span><span class="date">6 nov</span></div>
+</article></section><section class="week"><h2>Semana 2 <small>7 dic – 13 dic</small></h2><article class="post" data-format="carousel" id="p16">
+  <div class="when"><span class="n">16</span><span class="day">lun</span><span class="date">7 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>How well do you really know me?</h3>
@@ -434,7 +203,7 @@ Play it free (no sign up) → link in bio
     </div>
   </div>
 </article><article class="post" data-format="reel" id="p17">
-  <div class="when"><span class="n">17</span><span class="day">sáb</span><span class="date">7 nov</span></div>
+  <div class="when"><span class="n">17</span><span class="day">mar</span><span class="date">8 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>Best friends rapid fire</h3>
@@ -454,8 +223,8 @@ Play it free (no sign up) → link in bio
       <dl class="meta"><div><dt>Audio</dt><dd>Audio rápido/upbeat en tendencia (que marque el ritmo)</dd></div><div><dt>Nota</dt><dd>Formato rapid fire. Elige un audio con beat marcado; cada opción dura 1,25 s.</dd></div></dl>
     </div>
   </div>
-</article></section><section class="week"><h2>Semana 4 <small>9 nov – 15 nov</small></h2><article class="post" data-format="reel" id="p18">
-  <div class="when"><span class="n">18</span><span class="day">lun</span><span class="date">9 nov</span></div>
+</article><article class="post" data-format="reel" id="p18">
+  <div class="when"><span class="n">18</span><span class="day">mié</span><span class="date">9 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>Attractive for no reason</h3>
@@ -476,7 +245,7 @@ Play it free (no sign up) → link in bio
     </div>
   </div>
 </article><article class="post" data-format="carousel" id="p19">
-  <div class="when"><span class="n">19</span><span class="day">mar</span><span class="date">10 nov</span></div>
+  <div class="when"><span class="n">19</span><span class="day">jue</span><span class="date">10 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>Better than “how was your day?”</h3>
@@ -497,7 +266,7 @@ Play it free (no sign up) → link in bio
     </div>
   </div>
 </article><article class="post" data-format="post" id="p20">
-  <div class="when"><span class="n">20</span><span class="day">mié</span><span class="date">11 nov</span></div>
+  <div class="when"><span class="n">20</span><span class="day">vie</span><span class="date">11 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>Where you're the  same:  easy. Where you're  -ish:  that's the conversation.</h3>
@@ -518,7 +287,7 @@ Play it free (no sign up) → link in bio
     </div>
   </div>
 </article><article class="post" data-format="reel" id="p21">
-  <div class="when"><span class="n">21</span><span class="day">jue</span><span class="date">12 nov</span></div>
+  <div class="when"><span class="n">21</span><span class="day">sáb</span><span class="date">12 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>POV: you were SURE</h3>
@@ -538,8 +307,8 @@ Play it free (no sign up) → link in bio
       <dl class="meta"><div><dt>Audio</dt><dd>Audio trend de “shock/reacción” del momento</dd></div><div><dt>Nota</dt><dd>Era para grabar; pasó a Reel animado (variante adivinar la respuesta).</dd></div></dl>
     </div>
   </div>
-</article><article class="post" data-format="carousel" id="p22">
-  <div class="when"><span class="n">22</span><span class="day">vie</span><span class="date">13 nov</span></div>
+</article></section><section class="week"><h2>Semana 3 <small>14 dic – 20 dic</small></h2><article class="post" data-format="carousel" id="p22">
+  <div class="when"><span class="n">22</span><span class="day">lun</span><span class="date">14 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>Hypotheticals that start real conversations</h3>
@@ -560,7 +329,7 @@ Play it free (no sign up) → link in bio
     </div>
   </div>
 </article><article class="post" data-format="reel" id="p23">
-  <div class="when"><span class="n">23</span><span class="day">sáb</span><span class="date">14 nov</span></div>
+  <div class="when"><span class="n">23</span><span class="day">mar</span><span class="date">15 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>Couples rapid fire</h3>
@@ -580,8 +349,8 @@ Play it free (no sign up) → link in bio
       <dl class="meta"><div><dt>Audio</dt><dd>Audio rápido/upbeat en tendencia (que marque el ritmo)</dd></div><div><dt>Nota</dt><dd>Formato rapid fire (la muestra que aprobaste).</dd></div></dl>
     </div>
   </div>
-</article></section><section class="week"><h2>Semana 5 <small>16 nov – 22 nov</small></h2><article class="post" data-format="reel" id="p24">
-  <div class="when"><span class="n">24</span><span class="day">lun</span><span class="date">16 nov</span></div>
+</article><article class="post" data-format="reel" id="p24">
+  <div class="when"><span class="n">24</span><span class="day">mié</span><span class="date">16 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>Who's more likely to…</h3>
@@ -602,7 +371,7 @@ Play it free (no sign up) → link in bio
     </div>
   </div>
 </article><article class="post" data-format="carousel" id="p25">
-  <div class="when"><span class="n">25</span><span class="day">mar</span><span class="date">17 nov</span></div>
+  <div class="when"><span class="n">25</span><span class="day">jue</span><span class="date">17 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>How to play Sameeeish</h3>
@@ -623,7 +392,7 @@ Play it free (no sign up) → link in bio
     </div>
   </div>
 </article><article class="post" data-format="post" id="p26">
-  <div class="when"><span class="n">26</span><span class="day">mié</span><span class="date">18 nov</span></div>
+  <div class="when"><span class="n">26</span><span class="day">vie</span><span class="date">18 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>What's a completely normal thing that people do that irrationally annoys you?</h3>
@@ -643,71 +412,8 @@ Play it free (no sign up) → link in bio
       <dl class="meta"><div><dt>Nota</dt><dd>Post para generar comentarios. Responde con humor.</dd></div></dl>
     </div>
   </div>
-</article><article class="post" data-format="reel" id="p27">
-  <div class="when"><span class="n">27</span><span class="day">jue</span><span class="date">19 nov</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>Friendsgiving: who's more likely to…</h3>
-      <div class="chips"><span class="chip chip--reel">Reel</span><span class="chip">Date night</span><span class="chip chip--ready">Listo para subir</span></div>
-    </header>
-    <div class="frames"><video src="out/27-reel.mp4" poster="out/27-reel-cover.png" controls muted loop playsinline preload="none" width="1080" height="1920"></video></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c27">Copiar caption</button></div>
-      <pre class="caption" id="c27">Friendsgiving edition: who's more likely to… 🍂
-
-Play it at the table, or send it to the group chat and let the accusations begin.
-
-Play it free (no sign up) → link in bio
-
-#friendsgiving #friendsgivingideas #bestfriends #gamenight</pre>
-      
-      <dl class="meta"><div><dt>Audio</dt><dd>Audio cálido/otoñal con ritmo</dd></div><div><dt>Nota</dt><dd>Era para grabar; pasó a rapid fire “Who's more likely to”.</dd></div></dl>
-    </div>
-  </div>
-</article><article class="post" data-format="carousel" id="p28">
-  <div class="when"><span class="n">28</span><span class="day">vie</span><span class="date">20 nov</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>Questions to ask around the table</h3>
-      <div class="chips"><span class="chip chip--carousel">Carrusel</span><span class="chip">Fechas</span><span class="chip chip--ready">Listo para subir</span></div>
-    </header>
-    <div class="frames strip" tabindex="0" aria-label="Slides del carrusel"><img src="out/28-carousel/01.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/28-carousel/02.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/28-carousel/03.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/28-carousel/04.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/28-carousel/05.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/28-carousel/06.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/28-carousel/07.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/28-carousel/08.png" alt="" loading="lazy" width="1080" height="1350"></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c28">Copiar caption</button></div>
-      <pre class="caption" id="c28">Skip the small talk this Friendsgiving. 🍂
-
-Go around the table, or pair up and play in Sameeeish before dessert.
-
-Play it free (no sign up) → link in bio
-
-#friendsgiving #friendsgivingideas #bestfriends #conversationstarters</pre>
-      
-      <dl class="meta"><div><dt>Nota</dt><dd>La última pregunta es propia de temporada; el resto viene de “Friendship Check”.</dd></div></dl>
-    </div>
-  </div>
-</article><article class="post" data-format="reel" id="p31">
-  <div class="when"><span class="n">31</span><span class="day">vie</span><span class="date">20 nov</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>GTA VI couples edition</h3>
-      <div class="chips"><span class="chip chip--reel">Reel</span><span class="chip">Fechas</span><span class="chip chip--ready">Listo para subir</span></div>
-    </header>
-    <div class="frames"><video src="out/31-reel.mp4" poster="out/31-reel-cover.png" controls muted loop playsinline preload="none" width="1080" height="1920"></video></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c31">Copiar caption</button></div>
-      <pre class="caption" id="c31">13 years later, GTA VI is finally here. 🎮 So is the real relationship test.
-
-Are you the Lucia or the Jason? Would you sign the GTA contract? And where in Leonida would you two meet?
-
-Send this to your player 2 and compare. Play it free (no sign up) → link in bio
-
-#gtavi #gta6 #gamercouple #couplesquestions #leonida</pre>
-      
-      <dl class="meta"><div><dt>Audio</dt><dd>Audio en tendencia de GTA VI / gaming (usa uno del momento en Instagram)</dd></div><div><dt>Nota</dt><dd>Extra por el lanzamiento de GTA VI (19 nov 2026), basado en lo viral de la semana: los contratos de pareja, Lucia y Jason, el mapa de Leonida y las misiones de “chore simulator”. Usa el arte de Lucia y Jason aportado por el equipo (assets/gta): primeros planos con zoom cuando habla cada uno, marcadores con su cara en el mapa y la paleta de atardecer de las referencias.</dd></div></dl>
-    </div>
-  </div>
 </article><article class="post" data-format="reel" id="p29">
-  <div class="when"><span class="n">29</span><span class="day">sáb</span><span class="date">21 nov</span></div>
+  <div class="when"><span class="n">29</span><span class="day">sáb</span><span class="date">19 dic</span></div>
   <div class="body">
     <header class="head">
       <h3>I guessed. They answered.</h3>
@@ -727,28 +433,9 @@ Play it free (no sign up) → link in bio
       <dl class="meta"><div><dt>Audio</dt><dd>Audio suave/emocional</dd></div><div><dt>Nota</dt><dd>Variante del formato chat: adivinar la respuesta del otro.</dd></div></dl>
     </div>
   </div>
-</article></section><section class="week"><h2>Semana 6 <small>23 nov – 29 nov</small></h2><article class="post" data-format="carousel" id="p30">
-  <div class="when"><span class="n">30</span><span class="day">lun</span><span class="date">23 nov</span></div>
-  <div class="body">
-    <header class="head">
-      <h3>Dinner questions that won't start a fight</h3>
-      <div class="chips"><span class="chip chip--carousel">Carrusel</span><span class="chip">Fechas</span><span class="chip chip--ready">Listo para subir</span></div>
-    </header>
-    <div class="frames strip" tabindex="0" aria-label="Slides del carrusel"><img src="out/30-carousel/01.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/30-carousel/02.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/30-carousel/03.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/30-carousel/04.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/30-carousel/05.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/30-carousel/06.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/30-carousel/07.png" alt="" loading="lazy" width="1080" height="1350"><img src="out/30-carousel/08.png" alt="" loading="lazy" width="1080" height="1350"></div>
-    <div class="copy">
-      <div class="caption-head"><span class="label">Caption</span><button type="button" class="copy-btn" data-copy="c30">Copiar caption</button></div>
-      <pre class="caption" id="c30">Thanksgiving dinner, minus the politics. 🦃
-
-6 questions that get everyone talking (and nobody yelling). Save for Thursday.
-
-Play it free (no sign up) → link in bio
-
-#thanksgiving #thanksgivingdinner #conversationstarters #familytime</pre>
-      
-      <dl class="meta"><div><dt>Nota</dt><dd>Publicar el lunes para que lo guarden antes del jueves 26.</dd></div></dl>
-    </div>
-  </div>
 </article></section>
+  <section class="week done-list"><h2>Ya publicado</h2><ul><li><span class="n">#1</span> What is Sameeeish? <small>Reel</small></li><li><span class="n">#2</span> 10 first-date questions that aren't boring <small>Carrusel</small></li><li><span class="n">#3</span> Which reality show would we fail at? <small>Reel</small></li><li><span class="n">#4</span> If we won $10 million <small>Reel</small></li><li><span class="n">#5</span> A date night in, sorted. <small>Carrusel</small></li><li><span class="n">#6</span> Best friends: how well do you know me? <small>Reel</small></li><li><span class="n">#7</span> Ask these before moving in together <small>Carrusel</small></li><li><span class="n">#8</span> No score. No sign up. Just  two perspectives.  <small>Post</small></li><li><span class="n">#9</span> How to play Sameeeish in 15 seconds <small>Reel</small></li><li><span class="n">#10</span> Spooky-ish questions for two <small>Carrusel</small></li></ul></section>
+  <section class="week done-list"><h2>Archivo <small>pasó la fecha sin publicarse, guardado para el próximo año</small></h2><ul><li><span class="n">#11</span> Who dies first in a horror movie? <small>Reel</small></li><li><span class="n">#27</span> Friendsgiving: who's more likely to… <small>Reel</small></li><li><span class="n">#28</span> Questions to ask around the table <small>Carrusel</small></li><li><span class="n">#30</span> Dinner questions that won't start a fight <small>Carrusel</small></li><li><span class="n">#31</span> GTA VI couples edition <small>Reel</small></li></ul></section>
 </div>
 <script>
 const KIND = {"1":"animated","2":"","3":"animated","4":"animated","5":"","6":"animated","7":"","8":"","9":"animated","10":"","11":"animated","12":"animated","13":"","14":"","15":"animated","16":"","17":"animated","18":"animated","19":"","20":"","21":"animated","22":"","23":"animated","24":"animated","25":"","26":"","27":"animated","28":"","29":"animated","30":"","31":"animated"};

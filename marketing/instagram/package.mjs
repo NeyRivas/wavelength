@@ -37,7 +37,7 @@ mkdirSync(base, { recursive: true });
 
 writeFileSync(
   join(base, "00 Cómo usar.txt"),
-  `Sameeeish · Instagram · 30 publicaciones (20 oct – 23 nov 2026)
+  `Sameeeish · Instagram · lo que sigue por publicar
 
 Cada carpeta es un día de publicación, en orden por fecha.
 Dentro de cada carpeta:
@@ -57,7 +57,8 @@ Fijar en el perfil: publicaciones #1, #2 y #9.
 `,
 );
 
-for (const p of POSTS) {
+// Only what is still to publish.
+for (const p of POSTS.filter((x) => !x.status)) {
   const nn = String(p.n).padStart(2, "0");
   const d = new Date(`${p.date}T12:00:00`);
   const title =
