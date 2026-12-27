@@ -16,8 +16,8 @@
  *
  * `status`: "published" (already on Instagram) or "archived" (its date passed
  * unpublished, e.g. seasonal posts; kept for next year). No status = upcoming.
- * Schedule reset Dec 1, 2026 (nothing published after #10) and again Dec 16
- * (nothing after #14), pausing Dec 24-25 and Dec 31-Jan 1.
+ * Schedule reset Dec 1, 2026 (nothing published after #10) and again Dec 27
+ * (nothing after #14), with no posts Dec 31-Jan 1.
  */
 
 const TAGS = {
@@ -405,7 +405,7 @@ ${PLAY}`,
   },
   {
     n: 15,
-    date: "2026-12-16",
+    date: "2026-12-27",
     format: "reel",
     kind: "animated",
     motion: "chatplus",
@@ -431,7 +431,7 @@ ${PLAY}`,
   },
   {
     n: 16,
-    date: "2026-12-17",
+    date: "2026-12-28",
     format: "carousel",
     pillar: "Preguntas",
     mood: "Friends",
@@ -456,7 +456,7 @@ ${PLAY}`,
   },
   {
     n: 17,
-    date: "2026-12-18",
+    date: "2026-12-29",
     format: "reel",
     kind: "animated",
     motion: "rapid",
@@ -489,7 +489,7 @@ ${PLAY}`,
   // ── Semana 4 ─────────────────────────────────────────────────────────────
   {
     n: 18,
-    date: "2026-12-19",
+    date: "2026-12-30",
     format: "reel",
     kind: "animated",
     motion: "chat",
@@ -513,7 +513,7 @@ ${PLAY}`,
   },
   {
     n: 19,
-    date: "2026-12-21",
+    date: "2027-01-02",
     format: "carousel",
     pillar: "Preguntas",
     mood: "Romantic",
@@ -540,7 +540,7 @@ ${PLAY}`,
   },
   {
     n: 20,
-    date: "2026-12-22",
+    date: "2027-01-04",
     format: "post",
     pillar: "Producto",
     statement: {
@@ -557,7 +557,7 @@ ${PLAY}`,
   },
   {
     n: 21,
-    date: "2026-12-23",
+    date: "2027-01-05",
     format: "reel",
     kind: "animated",
     motion: "chatplus",
@@ -582,7 +582,7 @@ ${PLAY}`,
   },
   {
     n: 22,
-    date: "2026-12-26",
+    date: "2027-01-06",
     format: "carousel",
     pillar: "Preguntas",
     mood: "Hypothetical",
@@ -608,7 +608,7 @@ ${PLAY}`,
   },
   {
     n: 23,
-    date: "2026-12-28",
+    date: "2027-01-07",
     format: "reel",
     kind: "animated",
     motion: "rapid",
@@ -640,7 +640,7 @@ ${PLAY}`,
   // ── Semana 5 ─────────────────────────────────────────────────────────────
   {
     n: 24,
-    date: "2026-12-29",
+    date: "2027-01-08",
     format: "reel",
     kind: "animated",
     motion: "rapid",
@@ -673,7 +673,7 @@ ${PLAY}`,
   },
   {
     n: 25,
-    date: "2026-12-30",
+    date: "2027-01-09",
     format: "carousel",
     pillar: "Producto",
     mood: "How it works",
@@ -703,7 +703,7 @@ ${PLAY}`,
   },
   {
     n: 26,
-    date: "2027-01-02",
+    date: "2027-01-11",
     format: "post",
     pillar: "Preguntas",
     mood: "Funny",
@@ -776,7 +776,7 @@ ${PLAY}`,
   },
   {
     n: 29,
-    date: "2027-01-04",
+    date: "2027-01-12",
     format: "reel",
     kind: "animated",
     motion: "chat",
